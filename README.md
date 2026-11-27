@@ -53,11 +53,11 @@ This is a **beta** release:
 
 If something doesn't work, please [open an issue](../../issues).
 
-## Checksums (v0.1.1, SHA-256)
+## Checksums (v0.1.2, SHA-256)
 
 ```
-02bdcc2378073e8b486dd3d7679eb8f6e010a4df9174afc633f9c2e9d713eb9a  ScreenCompanion-windows-x64.zip
-08ad7aadb1dd49e43b9f1bf010dac9bb188798fde31d0d2e347a331d8b65db1d  ScreenCompanion-macos-arm64.zip
+5a36ce70a1deca09d551dd3599393ae23e7652a7a519672fb6e59721a6d1d152  ScreenCompanion-windows-x64.zip
+49772be37aae5f6e4e7652603fa9a5c5be7cb7a72d2641b93ee0b3bdf0c5ba59  ScreenCompanion-macos-arm64.zip
 ```
 
 World of Warcraft is a trademark of Blizzard Entertainment. Screen Companion is not affiliated with or endorsed by Blizzard.

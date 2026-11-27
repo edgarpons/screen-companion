@@ -6,7 +6,7 @@ This is the PC half of **Screen Companion**. You also need the addon, from Curse
 
 ## Download
 
-Get the latest version from **[Releases](../../releases/latest)**:
+Get the latest version from **[Releases](../../releases)**:
 
 | System | File |
 | --- | --- |

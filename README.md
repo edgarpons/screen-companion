@@ -23,6 +23,7 @@ You don't need to install anything else: each download has everything it needs i
    - **Local network:** your phone and PC are on the same Wi-Fi. This is the simplest option.
    - **Tailscale:** works from anywhere and is encrypted end to end. You need [Tailscale](https://tailscale.com) installed on both the PC and the phone.
 4. Scan the QR code with your phone.
+5. The first time, the app measures your screen and may ask you to type `/reload` in the game. After that, the strip shrinks to the smallest size your screen reads reliably (often 2 pixels per block).
 
 To stop the app, click **Quit** on its page (on Windows, closing the app's window also works).
 
@@ -52,11 +53,11 @@ This is a **beta** release:
 
 If something doesn't work, please [open an issue](../../issues).
 
-## Checksums (v0.1.0, SHA-256)
+## Checksums (v0.1.1, SHA-256)
 
 ```
-b6f81b9a1c4f8cb2b39e2e8e44f6e3d30cd44c4e52271d92674e897b195128ec  ScreenCompanion-windows-x64.zip
-cfc79b92be95c68e7408aa1c45a4838c40e67edc536770f5384d6eca1c1e6228  ScreenCompanion-macos-arm64.zip
+02bdcc2378073e8b486dd3d7679eb8f6e010a4df9174afc633f9c2e9d713eb9a  ScreenCompanion-windows-x64.zip
+08ad7aadb1dd49e43b9f1bf010dac9bb188798fde31d0d2e347a331d8b65db1d  ScreenCompanion-macos-arm64.zip
 ```
 
 World of Warcraft is a trademark of Blizzard Entertainment. Screen Companion is not affiliated with or endorsed by Blizzard.
